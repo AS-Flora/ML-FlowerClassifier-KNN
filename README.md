@@ -350,7 +350,7 @@ Possible future improvements include:
 
 ## 👩‍💻 Author
 
-**Flora**
+**Anita Sultana Flora**
 
 Computer Science Student
 University of Global Village (UGV)
